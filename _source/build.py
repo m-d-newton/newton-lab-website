@@ -44,7 +44,9 @@ PUBS = [
          a="Kaczmarczyk A, Déclais AC, Newton MD, Boulton S, Lilley D, Rueda DS",
          d="In this work we observed, for the first time at single-molecule resolution, the full reaction pathway of the Holliday junction-resolving enzymes endonuclease I and GEN1. Both enzymes search DNA for junctions by one-dimensional diffusion and, once bound, cleave the junction within seconds and release the cut product. By mechanically manipulating the DNA, we showed that recognition and cleavage depend on the specific structure of the junction, revealing important mechanistic details of homologous recombination."),
     dict(t="CRISPR/Cas9 on- and off-target activity using correlative force and fluorescence single-molecule microscopy", j="Methods in Molecular Biology 2478", y=2022,
-         u=None, slug="cas9-methods-2022"),
+         u="https://doi.org/10.1007/978-1-0716-2229-2_13", slug="cas9-methods-2022",
+         a="Newton MD, Taylor BJ, Cuomo ME, Rueda DS",
+         d="Here we describe step by step how to use optical tweezers combined with confocal fluorescence microscopy and microfluidics to watch single Cas9 complexes binding and cutting DNA. The chapter covers preparing labelled guides and DNA, imaging on-target and force-induced off-target binding, mapping where off-target events occur, measuring how long they last, and measuring the force needed to break apart Cas9 after it has cut."),
     dict(t="A minimal load-and-lock Ru(II) luminescent DNA probe", j="Angewandte Chemie", y=2021,
          u="https://onlinelibrary.wiley.com/doi/full/10.1002/ange.202108077", slug="ru-probe-2021",
          a="Newton MD*, Fairbanks SD*, Thomas JA, Rueda D", note="*Co-first author.",
@@ -52,7 +54,9 @@ PUBS = [
     dict(t="Cas12a target search and cleavage on force-stretched DNA", j="Physical Chemistry Chemical Physics", y=2021,
          u="https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp03408a", slug="cas12a-2021"),
     dict(t="Generation of versatile ss-dsDNA hybrid substrates for single-molecule analysis", j="STAR Protocols 2(2)", y=2021,
-         u=None, slug="star-protocols-2021"),
+         u="https://doi.org/10.1016/j.xpro.2021.100588", slug="star-protocols-2021",
+         a="Belan O, Moore G, Kaczmarczyk A, Newton MD, Anand R, Boulton SJ, Rueda DS",
+         d="Here we describe a fast, flexible way to make DNA molecules with single-stranded gaps of chosen length and position for single-molecule experiments. Cas9 nickase cuts one strand at two chosen sites, and stretching the DNA in optical tweezers melts out the segment between them. We show gaps from 0.2 to 18 kilobases and use them to watch RAD-51 filaments growing in both directions."),
     dict(t="A conserved ATP- and Scc2/4-dependent activity for cohesin in tethering DNA molecules", j="Science Advances", y=2019,
          u="https://www.science.org/doi/full/10.1126/sciadv.aay6804", slug="cohesin-2019",
          a="Gutierrez-Escribano P*, Newton MD*, Llauró A, Huber J, Tanasie L, Davy J, Aly I, Aramayo R, Montoya A, Kramer H, Stigler J, Rueda D, Aragon L",
@@ -223,6 +227,10 @@ def pub_full(p):
     summary = f'<p class="pub-summary">{e(p["d"])}</p>' if p.get("d") else ""
     links = []
     if p["u"]: links.append(f'<a href="{e(p["u"])}">{"Read the preprint" if p["j"] == "bioRxiv" else "Read the paper"}</a>')
+    pdf = os.path.join(OUT, "papers", f'{p["slug"]}.pdf')
+    if os.path.exists(pdf):
+        mb = max(1, round(os.path.getsize(pdf) / 1e6))
+        links.append(f'<a href="/papers/{p["slug"]}.pdf" download>PDF, {mb} MB</a>')
     links_html = f'<p class="pub-links">{" ".join(links)}</p>' if links else ""
     return f'''<li class="pub" id="{p["slug"]}">
 <div class="pub-fig"><span aria-hidden="true">{e(p["j"].split(" 2")[0])}</span><img src="/images/publications/{p["slug"]}.jpg" alt="Figure from {e(p["t"])}" width="960" height="720" loading="lazy" onerror="this.remove()"></div>
