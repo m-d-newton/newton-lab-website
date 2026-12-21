@@ -233,7 +233,7 @@ def pub_full(p):
         links.append(f'<a href="/papers/{p["slug"]}.pdf" download>PDF, {mb} MB</a>')
     links_html = f'<p class="pub-links">{" ".join(links)}</p>' if links else ""
     return f'''<li class="pub" id="{p["slug"]}">
-<div class="pub-fig"><span aria-hidden="true">{e(p["j"].split(" 2")[0])}</span><img src="/images/publications/{p["slug"]}.jpg" alt="Figure from {e(p["t"])}" width="960" height="720" loading="lazy" onerror="this.remove()"></div>
+<div class="pub-fig"><span aria-hidden="true">{e(p["j"].split(" 2")[0])}</span><img src="/images/publications/{p["slug"]}.jpg" alt="Figure from {e(p["t"])}" loading="lazy" onerror="this.remove()"></div>
 <div class="pub-body">
 <h3 class="pub-head">{title}</h3>
 <p class="pub-meta"><i>{e(p["j"])}</i>, {p["y"]}</p>
