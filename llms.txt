@@ -1,0 +1,48 @@
+# Newton Lab, University of Sheffield
+
+> Single-molecule biophysics lab led by Dr Matt Newton (Wellcome Early Career Award Independent Research Fellow, School of Biosciences, University of Sheffield, UK). The lab uses correlative optical tweezers, confocal fluorescence microscopy and atomic force microscopy to study DNA–protein interactions.
+
+## About Dr Matt Newton
+
+Dr Matt Newton is a single-molecule biophysicist and Wellcome Early Career Award Independent Research Fellow in the School of Biosciences at the University of Sheffield, where he leads the Newton Lab. His group uses correlative optical tweezers, fluorescence microscopy and atomic force microscopy to watch individual proteins act on single DNA molecules in real time, revealing the mechanisms that protect, repair and edit the genome.
+
+Matt is known for showing that DNA mechanics controls the specificity of CRISPR/Cas9: stretching and negative supercoiling of DNA induce Cas9 off-target activity across the genome (Nature Structural & Molecular Biology, 2019; Molecular Cell, 2023). His recent work discovered that the shelterin protein TRF2 forms force-resistant bridges between distant telomeric DNA repeats, a candidate first step in forming the protective telomere T-loop (Nature Communications, 2026). He has also contributed single-molecule studies of DNA repair enzymes, Holliday junction resolution, cohesin and DNA-binding compounds, published in journals including Nature, Nature Communications, Molecular Cell and Science Advances.
+
+Matt did his PhD in single-molecule biophysics with Prof David Rueda at the MRC London Institute of Medical Sciences and Imperial College London, then worked as a postdoctoral fellow and Wellcome Early Career Award Fellow in Prof Simon Boulton's DSB Repair Metabolism Laboratory at the Francis Crick Institute, before establishing his independent group in Sheffield in 2024. He is Principal Investigator on an MRC Mid-range Equipment grant that brought a LUMICKS confocal optical-tweezers microscope to Sheffield, co-organises national single-molecule meetings, and serves as an expert reviewer for the French National Research Agency (ANR).
+
+Expertise: Single-molecule biophysics; Correlative optical tweezers and confocal fluorescence microscopy; Force spectroscopy of DNA and DNA–protein complexes; Telomeres, shelterin and T-loops; CRISPR/Cas9 specificity and gene-editing safety; DNA damage and repair, Holliday junctions and helicases; DNA supercoiling and topology; DNA-binding drugs and probes.
+
+Contact for speaking invitations, collaborations and peer review: matthew.newton@sheffield.ac.uk
+
+## Key pages
+
+- [Dr Matt Newton: biography, talks and peer review](https://www.newton-lab.uk/matt-newton/)
+- [Research overview and collaborators](https://www.newton-lab.uk/research/)
+- [Optical tweezers and single-molecule biophysics](https://www.newton-lab.uk/research/optical-tweezers/): Correlative optical tweezers and confocal fluorescence at the University of Sheffield: we stretch and twist single DNA molecules and watch proteins act on them.
+- [Telomeres, genome stability and ageing](https://www.newton-lab.uk/research/telomeres-shelterin/): How does shelterin protect chromosome ends? We use single-molecule optical tweezers and AFM to watch shelterin and TRF2 remodel telomeric DNA.
+- [Gene editing and CRISPR/Cas9 specificity](https://www.newton-lab.uk/research/crispr-cas9-gene-editing/): Single-molecule CRISPR/Cas9: we showed that DNA stretching and negative supercoiling induce genome-wide Cas9 off-target activity, with implications for gene editing.
+- [DNA damage, repair and cancer](https://www.newton-lab.uk/research/dna-damage-repair/): We watch DNA repair proteins find and process Holliday junctions, double-strand breaks and G-quadruplexes one molecule at a time, using optical tweezers and smFRET.
+- [Genome organisation](https://www.newton-lab.uk/research/genome-organisation/): Single-molecule studies of genome organisation: how cohesin tethers DNA and how type II topoisomerases untangle it, using optical tweezers.
+- [DNA-targeting drugs and therapeutics](https://www.newton-lab.uk/research/dna-binding-drugs/): Optical-tweezers force spectroscopy reveals how DNA-binding drugs, luminescent probes and triplex-forming oligonucleotides bind DNA: binding mode, affinity and kinetics.
+- [Publications](https://www.newton-lab.uk/publications/)
+- [Team](https://www.newton-lab.uk/team/)
+- [News](https://www.newton-lab.uk/news/)
+- [Opportunities](https://www.newton-lab.uk/opportunities/)
+
+## Selected publications
+
+- TRF2 mediates force-resistant bridging of distal telomeric DNA repeats. Nature Communications (2026). https://www.nature.com/articles/s41467-026-81119-x
+- Negative DNA supercoiling induces genome-wide Cas9 off-target activity. Molecular Cell (2023). https://www.cell.com/molecular-cell/fulltext/S1097-2765(23)00701-3
+- HLTF resolves G4s and promotes G4-induced replication fork slowing to maintain genome stability. Molecular Cell (2024). https://doi.org/10.1016/j.molcel.2024.07.018
+- HELQ is a dual-function DSB repair enzyme modulated by RPA and RAD51. Nature (2022). https://www.nature.com/articles/s41586-021-04261-0
+- Search and processing of Holliday junctions within long DNA by junction-resolving enzymes. Nature Communications (2022). https://www.nature.com/articles/s41467-022-33503-6
+- A minimal load-and-lock Ru(II) luminescent DNA probe. Angewandte Chemie (2021). https://onlinelibrary.wiley.com/doi/full/10.1002/ange.202108077
+- Cas12a target search and cleavage on force-stretched DNA. Physical Chemistry Chemical Physics (2021). https://pubs.rsc.org/en/content/articlehtml/2021/cp/d1cp03408a
+- A conserved ATP- and Scc2/4-dependent activity for cohesin in tethering DNA molecules. Science Advances (2019). https://www.science.org/doi/full/10.1126/sciadv.aay6804
+- DNA stretching induces Cas9 off-target activity. Nature Structural & Molecular Biology (2019). https://www.nature.com/articles/s41594-019-0188-z
+
+## Profiles
+
+- ORCID: https://orcid.org/0000-0002-9453-6791
+- Google Scholar: https://scholar.google.com/citations?hl=en&user=Hpw7nPQAAAAJ&view_op=list_works
+- University of Sheffield: https://sheffield.ac.uk/biosciences/people/academic-staff/matt-newton
